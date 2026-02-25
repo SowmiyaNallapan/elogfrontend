@@ -1,0 +1,145 @@
+.classes-content {
+  margin-left: 240px;
+  margin-top: 60px;
+  padding: 32px;
+  background: #f4f6f9;
+  min-height: calc(100vh - 60px);
+}
+
+.classes-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.classes-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #222;
+}
+
+.classes-header p {
+  color: #888;
+  font-size: 1.1rem;
+}
+
+.classes-add-btn {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.classes-add-btn:hover {
+  background: #1251a3;
+}
+
+.classes-search-row {
+  margin-bottom: 24px;
+}
+
+.classes-search {
+  width: 100%;
+  padding: 10px 16px;
+  border: 1.5px solid #e3edff;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f7f9fa;
+  outline: none;
+}
+
+.classes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 24px;
+}
+
+.class-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(31,79,216,0.07);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.class-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.class-card-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #222;
+}
+
+.class-card-room {
+  background: #f4f6f9;
+  color: #1976d2;
+  border-radius: 8px;
+  padding: 4px 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.class-card-teacher {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.class-card-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #e3edff;
+  color: #1976d2;
+  font-weight: 700;
+  font-size: 1rem;
+  text-align: center;
+  line-height: 36px;
+  display: inline-block;
+}
+
+.class-card-teacher-name {
+  font-weight: 600;
+  color: #222;
+}
+
+.class-card-teacher-role {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.class-card-info {
+  display: flex;
+  gap: 18px;
+  color: #888;
+  font-size: 0.98rem;
+  margin-bottom: 4px;
+}
+
+.class-card-subjects {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.class-card-subject {
+  background: #e3edff;
+  color: #1976d2;
+  border-radius: 8px;
+  padding: 4px 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}

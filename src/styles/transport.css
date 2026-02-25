@@ -1,0 +1,192 @@
+.transport-content {
+  margin-left: 240px;
+  margin-top: 60px;
+  padding: 32px;
+  background: #f4f6f9;
+  min-height: calc(100vh - 60px);
+}
+
+.transport-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.transport-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #222;
+}
+
+.transport-header p {
+  color: #888;
+  font-size: 1.1rem;
+}
+
+.transport-add-btn {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.transport-add-btn:hover {
+  background: #1251a3;
+}
+
+.transport-search-row {
+  margin-bottom: 24px;
+}
+
+.transport-search {
+  width: 100%;
+  padding: 10px 16px;
+  border: 1.5px solid #e3edff;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f7f9fa;
+  outline: none;
+}
+
+.transport-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 24px;
+}
+
+.bus-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(31,79,216,0.07);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bus-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bus-card-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1976d2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bus-card-icon {
+  font-size: 1.3rem;
+}
+
+.bus-card-status {
+  font-size: 0.98rem;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 4px 12px;
+  text-transform: capitalize;
+}
+
+.bus-card-status.active {
+  background: #e3ffe3;
+  color: #2ecc40;
+}
+
+.bus-card-status.maintenance {
+  background: #fff6e3;
+  color: #ffb300;
+}
+
+.bus-card-route {
+  color: #888;
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.bus-card-driver-label {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.bus-card-driver-name {
+  font-weight: 600;
+  color: #222;
+}
+
+.bus-card-driver-phone {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.bus-card-capacity-label {
+  color: #888;
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+
+.bus-card-capacity-bar {
+  background: #e3edff;
+  border-radius: 8px;
+  height: 10px;
+  position: relative;
+  margin-bottom: 4px;
+  margin-top: 2px;
+}
+
+.bus-card-capacity-fill {
+  background: #1976d2;
+  height: 100%;
+  border-radius: 8px;
+}
+
+.bus-card-capacity-text {
+  position: absolute;
+  right: 8px;
+  top: -18px;
+  font-size: 0.95rem;
+  color: #1976d2;
+  font-weight: 600;
+}
+
+.bus-card-info-row {
+  display: flex;
+  gap: 24px;
+  margin-top: 4px;
+}
+
+.bus-card-info-label {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.bus-card-info-value {
+  font-weight: 600;
+  color: #222;
+}
+
+@media (max-width: 900px) {
+  .transport-content {
+    margin-left: 0;
+    padding: 16px;
+  }
+  .transport-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .transport-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}

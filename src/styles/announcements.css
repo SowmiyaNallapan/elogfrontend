@@ -1,0 +1,139 @@
+.announcements-content {
+  margin-left: 240px;
+  margin-top: 60px;
+  padding: 32px;
+  background: #f4f6f9;
+  min-height: calc(100vh - 60px);
+}
+
+.announcements-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.announcements-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 4px;
+}
+
+.announcements-header p {
+  color: #888;
+  font-size: 1.1rem;
+  flex: 1;
+}
+
+.announcements-add-btn {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.announcements-add-btn:hover {
+  background: #1251a3;
+}
+
+.announcements-section {
+  margin-bottom: 32px;
+}
+
+.announcements-section-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #1976d2;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.announcements-pinned-list {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.announcement-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(31,79,216,0.07);
+  padding: 20px 24px;
+  flex: 1 1 340px;
+  min-width: 320px;
+  margin-bottom: 12px;
+  border-left: 4px solid transparent;
+}
+
+.announcement-card.pinned {
+  border-left: 4px solid #1976d2;
+}
+
+.announcement-card-title {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #222;
+  margin-bottom: 6px;
+}
+
+.announcement-card-desc {
+  color: #444;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.announcement-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 0.98rem;
+  color: #888;
+}
+
+.announcement-card-type {
+  background: #e3edff;
+  color: #1976d2;
+  border-radius: 8px;
+  padding: 2px 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: lowercase;
+}
+
+.announcement-card-type.event {
+  background: #e3ffe3;
+  color: #2ecc40;
+}
+
+.announcement-card-type.urgent {
+  background: #ffeaea;
+  color: #e53935;
+}
+
+.announcements-recent-list .announcement-card {
+  margin-bottom: 16px;
+}
+
+@media (max-width: 900px) {
+  .announcements-content {
+    margin-left: 0;
+    padding: 16px;
+  }
+  .announcements-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .announcements-pinned-list {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

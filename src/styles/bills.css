@@ -1,0 +1,224 @@
+.bills-content {
+  margin-left: 240px;
+  margin-top: 60px;
+  padding: 32px;
+  background: #f4f6f9;
+  min-height: calc(100vh - 60px);
+}
+
+.bills-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.bills-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #222;
+}
+
+.bills-header p {
+  color: #888;
+  font-size: 1.1rem;
+}
+
+.bills-add-btn {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.bills-add-btn:hover {
+  background: #1251a3;
+}
+
+.bills-stats-row {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.bills-stat-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(31,79,216,0.07);
+  padding: 24px;
+  flex: 1 1 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  position: relative;
+}
+
+.bills-stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #222;
+}
+
+.bills-stat-label {
+  color: #888;
+  font-size: 1rem;
+}
+
+.bills-stat-sub {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.bills-stat-icon {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  font-size: 1.3rem;
+  opacity: 0.7;
+}
+
+.bills-table-section {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(31,79,216,0.07);
+  padding: 24px;
+}
+
+.bills-table-title {
+  font-weight: 600;
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+  color: #222;
+}
+
+.bills-table-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.bills-search {
+  flex: 1;
+  padding: 10px 16px;
+  border: 1.5px solid #e3edff;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f7f9fa;
+  outline: none;
+}
+
+.bills-filter {
+  padding: 10px 16px;
+  border: 1.5px solid #e3edff;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #fff;
+  outline: none;
+}
+
+.bills-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.bills-table th,
+.bills-table td {
+  padding: 14px 10px;
+  text-align: left;
+  font-size: 1rem;
+}
+
+.bills-table th {
+  color: #888;
+  font-weight: 600;
+  border-bottom: 2px solid #e3edff;
+}
+
+.bills-table tr:not(:last-child) {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.bills-type-icon {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  margin-right: 8px;
+  vertical-align: middle;
+  background: #e3edff;
+}
+
+.bills-type-electricity { background: #ffeaea; }
+.bills-type-water { background: #e3ffe3; }
+.bills-type-maintenance { background: #fff6e3; }
+.bills-type-supplies { background: #e3edff; }
+.bills-type-other { background: #f0f0f0; }
+
+.bills-status {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.bills-status.pending {
+  background: #fff6e3;
+  color: #ff9800;
+}
+
+.bills-status.paid {
+  background: #e3ffe3;
+  color: #2ecc40;
+}
+
+.bills-status.overdue {
+  background: #ffeaea;
+  color: #e53935;
+}
+
+.bills-action {
+  color: #1976d2;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 10px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.bills-action:hover {
+  background: #f4f6f9;
+}
+
+@media (max-width: 900px) {
+  .bills-content {
+    margin-left: 0;
+    padding: 16px;
+  }
+  .bills-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .bills-stats-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .bills-table-section {
+    padding: 10px;
+  }
+  .bills-table th,
+  .bills-table td {
+    padding: 8px 4px;
+    font-size: 0.95rem;
+  }
+}

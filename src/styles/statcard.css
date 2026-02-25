@@ -1,0 +1,25 @@
+.stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.stat-card.wide {
+  grid-column: span 2;
+}
+
+.stat-label {
+  color: #555;
+  font-size: 14px;
+}
+
+.stat-value {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.stat-trend {
+  color: green;
+  font-size: 12px;
+}

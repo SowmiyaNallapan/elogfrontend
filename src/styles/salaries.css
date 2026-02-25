@@ -1,0 +1,234 @@
+.salaries-content {
+  margin-left: 240px;
+  margin-top: 60px;
+  padding: 32px;
+  background: #f4f6f9;
+  min-height: calc(100vh - 60px);
+}
+
+.salaries-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.salaries-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #222;
+}
+
+.salaries-header p {
+  color: #888;
+  font-size: 1.1rem;
+}
+
+.salaries-stats-row {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.salaries-stat-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(31,79,216,0.07);
+  padding: 24px;
+  flex: 1 1 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  position: relative;
+}
+
+.salaries-stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #222;
+}
+
+.salaries-stat-label {
+  color: #888;
+  font-size: 1rem;
+}
+
+.salaries-stat-sub {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.salaries-stat-icon {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  font-size: 1.3rem;
+  opacity: 0.7;
+}
+
+.salaries-table-section {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(31,79,216,0.07);
+  padding: 24px;
+}
+
+.salaries-table-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.salaries-table-tabs button {
+  background: #f4f6f9;
+  border: 1.5px solid #e3edff;
+  color: #1976d2;
+  border-radius: 8px 8px 0 0;
+  padding: 10px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.salaries-table-tabs button.active,
+.salaries-table-tabs button:hover {
+  background: #fff;
+  color: #1976d2;
+  border-bottom: 2.5px solid #1976d2;
+}
+
+.salaries-table-title {
+  font-weight: 600;
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+  color: #222;
+}
+
+.salaries-table-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.salaries-search {
+  flex: 1;
+  padding: 10px 16px;
+  border: 1.5px solid #e3edff;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f7f9fa;
+  outline: none;
+}
+
+.salaries-filter {
+  padding: 10px 16px;
+  border: 1.5px solid #e3edff;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #fff;
+  outline: none;
+}
+
+.salaries-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.salaries-table th,
+.salaries-table td {
+  padding: 14px 10px;
+  text-align: left;
+  font-size: 1rem;
+}
+
+.salaries-table th {
+  color: #888;
+  font-weight: 600;
+  border-bottom: 2px solid #e3edff;
+}
+
+.salaries-table tr:not(:last-child) {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.salaries-emp-name {
+  font-weight: 600;
+  color: #222;
+}
+
+.salaries-emp-id {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.salaries-allowance {
+  color: #2ecc40;
+  font-weight: 600;
+}
+
+.salaries-deduction {
+  color: #e53935;
+  font-weight: 600;
+}
+
+.salaries-status {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.salaries-status.paid {
+  background: #e3ffe3;
+  color: #2ecc40;
+}
+
+.salaries-status.pending {
+  background: #fff6e3;
+  color: #ff9800;
+}
+
+.salaries-action {
+  color: #1976d2;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 10px;
+  border-radius: 8px;
+  transition: background 0.2s;
+  font-size: 1.2rem;
+}
+
+.salaries-action:hover {
+  background: #f4f6f9;
+}
+
+@media (max-width: 900px) {
+  .salaries-content {
+    margin-left: 0;
+    padding: 16px;
+  }
+  .salaries-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .salaries-stats-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .salaries-table-section {
+    padding: 10px;
+  }
+  .salaries-table th,
+  .salaries-table td {
+    padding: 8px 4px;
+    font-size: 0.95rem;
+  }
+}

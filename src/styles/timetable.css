@@ -1,0 +1,445 @@
+/* timetable.css */
+
+.timetable-content {
+  margin-left: 240px;
+  margin-top: 60px;
+  padding: 32px;
+  background: #f8fafc;
+  min-height: calc(100vh - 60px);
+}
+
+/* Page Header */
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 4px 0;
+}
+
+.page-subtitle {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+}
+
+.date-badge {
+  background: white;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 14px;
+  color: #1976d2;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+/* Controls */
+.controls-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #eef2f6;
+}
+
+.selector-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.selector-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #475569;
+  min-width: 60px;
+}
+
+.selector-group select {
+  padding: 10px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #1e293b;
+  background: white;
+  min-width: 200px;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.selector-group select:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 0 3px rgba(25,118,210,0.1);
+}
+
+/* Two-Column Grid */
+.timetable-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+/* Column Styles */
+.schedule-column,
+.teachers-column {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #eef2f6;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+}
+
+.column-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #f1f5f9;
+}
+
+.column-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+}
+
+.badge {
+  background: #eef2ff;
+  color: #1976d2;
+  padding: 4px 12px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Schedule List */
+.schedule-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 600px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.schedule-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.schedule-list::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 10px;
+}
+
+.schedule-list::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+/* Schedule Item */
+.schedule-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 12px;
+  transition: all 0.2s;
+  border-left: 4px solid #1976d2;
+}
+
+.schedule-item:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.schedule-item.break {
+  border-left-color: #ff9800;
+  background: #fff6e3;
+}
+
+.schedule-item.free {
+  border-left-color: #94a3b8;
+  background: #f1f5f9;
+}
+
+.period-info {
+  min-width: 100px;
+}
+
+.period-name {
+  font-weight: 600;
+  color: #1e293b;
+  font-size: 14px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.period-time {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.schedule-content {
+  flex: 1;
+}
+
+.subject-name {
+  font-weight: 600;
+  color: #1976d2;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.teacher-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #475569;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.teacher-icon {
+  font-size: 14px;
+}
+
+.room-info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.room-icon {
+  font-size: 12px;
+}
+
+.break-indicator {
+  color: #ff9800;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.free-indicator {
+  color: #64748b;
+  font-weight: 500;
+  font-size: 14px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.no-teacher {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+/* Teachers Column */
+.teachers-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 600px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.teachers-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.teachers-list::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 10px;
+}
+
+.teachers-list::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+/* Teacher Card */
+.teacher-card {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid #eef2f6;
+}
+
+.teacher-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.teacher-avatar {
+  width: 36px;
+  height: 36px;
+  background: #1976d2;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.teacher-header .teacher-name {
+  font-weight: 600;
+  color: #1e293b;
+  font-size: 15px;
+}
+
+/* Teacher Periods */
+.teacher-periods {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.period-marker {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: help;
+  position: relative;
+  transition: all 0.2s;
+}
+
+.period-marker:hover .marker-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.period-marker.busy {
+  background: #fee2e2;
+  color: #ef4444;
+  border: 1px solid #fecaca;
+}
+
+.period-marker.free {
+  background: #dcfce7;
+  color: #10b981;
+  border: 1px solid #bbf7d0;
+}
+
+.period-marker.break {
+  background: #fff6e3;
+  color: #ff9800;
+  border: 1px solid #ffedd5;
+}
+
+.marker-tooltip {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-5px);
+  background: #1e293b;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s;
+  z-index: 10;
+  pointer-events: none;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.marker-tooltip::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 5px;
+  border-style: solid;
+  border-color: #1e293b transparent transparent transparent;
+}
+
+/* Teacher Summary */
+.teacher-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #e2e8f0;
+}
+
+.busy-period {
+  background: #fee2e2;
+  color: #ef4444;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: help;
+}
+
+.fully-free {
+  background: #dcfce7;
+  color: #10b981;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .timetable-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .timetable-content {
+    margin-left: 0;
+    padding: 16px;
+  }
+  
+  .controls-row {
+    flex-direction: column;
+  }
+  
+  .selector-group {
+    width: 100%;
+  }
+  
+  .selector-group select {
+    flex: 1;
+  }
+  
+  .schedule-item {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .period-info {
+    min-width: auto;
+  }
+}
